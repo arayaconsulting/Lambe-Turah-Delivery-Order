@@ -1,9 +1,8 @@
-
 [
   {
     "id": "hemat-telur",
     "name": "Paket Hemat Telur",
-    "price": 10000,
+    "price": 9000,
     "category": "Paket Hemat",
     "description": "Nasi + telur ceplok 1 pcs + bumbu Lambe Turah",
     "image": "images/hemat-telur.webp"
@@ -11,7 +10,7 @@
   {
     "id": "hemat-usus",
     "name": "Paket Hemat Usus",
-    "price": 11000,
+    "price": 12000,
     "category": "Paket Hemat",
     "description": "Nasi + usus 40 gr + bumbu Lambe Turah",
     "image": "images/hemat-usus.webp"
@@ -61,13 +60,13 @@
     "name": "Ceker Lambe Turah",
     "price": 15000,
     "category": "Menu Satuan",
-    "description": "6 ceker + bumbu Lambe Turah",
+    "description": "5 ceker + bumbu Lambe Turah",
     "image": "images/ceker.webp"
   },
   {
     "id": "ceker-tanpa-tulang",
     "name": "Ceker Tanpa Tulang",
-    "price": 17000,
+    "price": 18000,
     "category": "Menu Satuan",
     "description": "Ceker tanpa tulang 100 gr + bumbu Lambe Turah",
     "image": "images/ceker-tanpa-tulang.webp"
@@ -75,15 +74,15 @@
   {
     "id": "kerang-ijo",
     "name": "Kerang Ijo Lambe Turah",
-    "price": 15000,
+    "price": 16000,
     "category": "Menu Satuan",
-    "description": "Kerang hijau + bumbu Lambe Turah",
+    "description": "Kerang hijau 130 gr + bumbu Lambe Turah",
     "image": "images/kerang-ijo.webp"
   },
   {
     "id": "usus",
     "name": "Usus Lambe Turah",
-    "price": 10000,
+    "price": 11000,
     "category": "Menu Satuan",
     "description": "Usus 80 gr + bumbu Lambe Turah",
     "image": "images/usus.webp"
@@ -91,7 +90,7 @@
   {
     "id": "kulit",
     "name": "Kulit Lambe Turah",
-    "price": 13000,
+    "price": 15000,
     "category": "Menu Satuan",
     "description": "Kulit 100 gr + bumbu Lambe Turah",
     "image": "images/kulit.webp"
@@ -99,7 +98,7 @@
   {
     "id": "sayap",
     "name": "Sayap Lambe Turah",
-    "price": 18000,
+    "price": 20000,
     "category": "Menu Satuan",
     "description": "Sayap ayam 3 pcs + bumbu Lambe Turah",
     "image": "images/sayap.webp"
@@ -107,7 +106,7 @@
   {
     "id": "udang",
     "name": "Udang Lambe Turah",
-    "price": 20000,
+    "price": 22000,
     "category": "Menu Satuan",
     "description": "Udang 100 gr + bumbu Lambe Turah",
     "image": "images/udang.webp"
@@ -115,7 +114,7 @@
   {
     "id": "kerang-darah",
     "name": "Kerang Dara Lambe Turah",
-    "price": 15000,
+    "price": 16000,
     "category": "Menu Satuan",
     "description": "Kerang dara 200 gr + bumbu Lambe Turah",
     "image": "images/kerang-darah.webp"
@@ -123,7 +122,7 @@
   {
     "id": "mix-0",
     "name": "Ceker Mix Usus",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi ceker dan usus",
     "image": "images/foto-asli/IMG_7646.webp"
@@ -139,7 +138,7 @@
   {
     "id": "mix-2",
     "name": "Ceker Mix Kerang Hijau",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi ceker dan kerang hijau",
     "image": "images/foto-asli/IMG_7649-1.webp"
@@ -147,7 +146,7 @@
   {
     "id": "mix-3",
     "name": "Ceker Mix Kerang Dara",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi ceker dan kerang dara",
     "image": "images/foto-asli/IMG_7651-1.webp"
@@ -155,7 +154,7 @@
   {
     "id": "mix-4",
     "name": "Usus Mix Sayap",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi usus dan sayap ayam",
     "image": "images/foto-asli/IMG_7665.webp"
@@ -163,7 +162,7 @@
   {
     "id": "mix-5",
     "name": "Usus Mix Kerang Hijau",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi usus dan kerang hijau",
     "image": "images/foto-asli/IMG_7658.webp"
@@ -171,7 +170,7 @@
   {
     "id": "mix-6",
     "name": "Usus Mix Kerang Dara",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi usus dan kerang dara",
     "image": "images/foto-asli/IMG_7654.webp"
@@ -195,7 +194,7 @@
   {
     "id": "mix-9",
     "name": "Kerang Hijau Mix Kerang Dara",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi kerang hijau dan kerang dara",
     "image": "images/foto-asli/IMG_7681.webp"
@@ -203,7 +202,7 @@
   {
     "id": "mix-10",
     "name": "Kulit Mix Ceker",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi kulit ayam dan ceker",
     "image": "images/foto-asli/IMG_6103.webp"
@@ -211,10 +210,34 @@
   {
     "id": "mix-11",
     "name": "Kulit Mix Kerang Hijau",
-    "price": 16000,
+    "price": 17000,
     "category": "Menu Mix",
     "description": "Kombinasi kulit ayam dan kerang hijau",
     "image": "images/foto-asli/IMG_6114.webp"
+  },
+  {
+    "id": "mix-12",
+    "name": "Kulit Mix Ceker Tanpa Tulang",
+    "price": 18000,
+    "category": "Menu Mix",
+    "description": "Kombinasi kulit ayam dan ceker tanpa tulang",
+    "image": ""
+  },
+  {
+    "id": "mix-13",
+    "name": "Kulit Mix Sayap",
+    "price": 18000,
+    "category": "Menu Mix",
+    "description": "Kombinasi kulit ayam dan sayap",
+    "image": ""
+  },
+  {
+    "id": "mix-14",
+    "name": "Kulit Mix Usus",
+    "price": 18000,
+    "category": "Menu Mix",
+    "description": "Kombinasi kulit ayam dan usus",
+    "image": ""
   },
   {
     "id": "air-mineral",
@@ -255,6 +278,14 @@
     "category": "Minuman",
     "description": "Kopi",
     "image": "images/kopi.webp"
+  },
+  {
+    "id": "beras-kencur",
+    "name": "Beras Kencur",
+    "price": 8000,
+    "category": "Minuman",
+    "description": "Minuman beras kencur",
+    "image": ""
   },
   {
     "id": "nasi",
