@@ -221,7 +221,7 @@
     "price": 18000,
     "category": "Menu Mix",
     "description": "Kombinasi kulit ayam dan ceker tanpa tulang",
-    "image": ""
+    "image": "images/kulit-mix-ceker-tanpa-tulang.webp"
   },
   {
     "id": "mix-13",
@@ -229,7 +229,7 @@
     "price": 18000,
     "category": "Menu Mix",
     "description": "Kombinasi kulit ayam dan sayap",
-    "image": ""
+    "image": "images/kulit-mix-sayap.webp"
   },
   {
     "id": "mix-14",
@@ -237,7 +237,7 @@
     "price": 18000,
     "category": "Menu Mix",
     "description": "Kombinasi kulit ayam dan usus",
-    "image": ""
+    "image": "images/kulit-mix-usus.webp"
   },
   {
     "id": "air-mineral",
